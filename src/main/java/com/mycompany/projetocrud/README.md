@@ -1,4 +1,4 @@
-# Projeto CRUD Java + JDBC + Docker 🚀
+# Projeto CRUD Java + JDBC + Docker
 
 Este projeto é uma aplicação Java Maven desenvolvida para demonstrar as operações fundamentais de um banco de dados (CRUD) em um ambiente containerizado com Docker.
 
